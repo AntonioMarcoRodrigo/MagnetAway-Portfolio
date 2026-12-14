@@ -2,6 +2,10 @@
 
 Magnet Away! is a portrait mobile puzzle game prototype built in Unity. Send magnets around a closed circuit to collect matching pieces. Each magnet returns to its waiting slot after the run. With five waiting slots, the order in which you send magnets matters.
 
+## Gameplay
+
+[▶ Watch Gameplay v1](https://youtube.com/shorts/SWSNX4cR-G0)
+
 ## What I built
 
 - An interactive 3D gameplay prototype with deterministic puzzle logic in C#.
